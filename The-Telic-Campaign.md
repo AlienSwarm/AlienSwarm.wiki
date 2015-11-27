@@ -1,1 +1,12 @@
-The Telic Campaign is an unofficial expansion pack for the Unreal Tournament 2004 award winning total conversion, Alien Swarm. In Alien Swarm, you control a squad of space marines through dangerous missions agaisnt hordes of hostile aliens. The game supports single and coop multiplayer modes. The Telic Expansion Pack builds upon this extremely fun gameplay by bringing eight new, unique missions in the form of a complete campaign. In addition to the maps, Telic expands the Alien Swarm universe with new weapons, extra items, more dangerous enemies, original mission objectives and various modifications to the standard game rules. The basic principles of Alien Swarm are retained: vibrant non-stop action and challenging situations that require active cooperation from the whole team. Stay sharp, watch those corners and remember.. short, controlled bursts. NEW! 'Escape From Rhea' is a new campaign continuing right where Telic left your unfortunate squad of brave marines: stuck in the...
+The Telic Campaign is an unofficial expansion pack for the Unreal Tournament 2004 award winning total conversion, Alien Swarm. 
+
+The following is a non exhaustive list of some of the new elements that Telic brings to the game:
+
+ - A unique campaign with 8 new missions.
+ - Varied mission environments: from abandoned bases and industrial facilities to high tech laboratories and underground caves.
+ - Seven new weapons that add on to the existing arsenal.
+ - New equipment items: from demolition explosives to sentry gun assembly kits and chemical grenades.
+ - Additional enemies with custom models and challlenging tactics.
+ - New interactive objects, NPCs, mission objectives, custom triggers and more.
+ - Tweaked game rules to enhance the cooperative aspects of the game.
+ - Optional mutators allowing players and server admins to customize the gameplay.
